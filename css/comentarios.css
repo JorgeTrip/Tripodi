@@ -159,7 +159,7 @@
   padding: 0.4rem 0.75rem;
   border-radius: var(--radius);
   cursor: pointer;
-  opacity: 0.6;
+  opacity: 0.92;
   transition: opacity 0.2s, color 0.2s;
 }
 .btn-moderacion-discreto:hover { opacity: 1; color: var(--gold-lt); border-color: var(--gold); }

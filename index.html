@@ -31,7 +31,7 @@
   
   <!-- SEO Básico -->
   <title>Tripodi — Viaje al Origen de un Apellido Milenario</title>
-  <meta name="description" content="Investigación histórica, genealógica y heráldica del apellido Tripodi. Explora su etimología, origen en la Magna Grecia, su distribución geográfica y personajes célebres.">
+  <meta name="description" content="Investigación histórica, genealógica y heráldica del apellido Tripodi: etimología griega, origen en Calabria, distribución mundial y personajes célebres.">
   <meta name="keywords" content="Tripodi, apellido Tripodi, genealogía Tripodi, origen Tripodi, heráldica Tripodi, apellido calabrés">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://tripodi.netlify.app/">
@@ -192,6 +192,8 @@ h1, h2, h3, .serif-display {
   max-width: 1100px;
   margin: 0 auto;
   padding: 5rem 2rem;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
 }
 .section-divider {
   width: 100%;
@@ -257,17 +259,13 @@ h1, h2, h3, .serif-display {
   margin-bottom: 1.5rem;
   position: relative;
   z-index: 2;
+  /* Sombra estática para evitar repaints continuos en móvil (TBT) */
   filter: drop-shadow(0 0 24px rgba(201,168,76,.5));
-  animation: glow-pulse 3s ease-in-out infinite;
 }
 .tripod-icon img {
   width: 180px;
   height: auto;
   display: block;
-}
-@keyframes glow-pulse {
-  0%, 100% { filter: drop-shadow(0 0 16px rgba(201,168,76,.4)); }
-  50% { filter: drop-shadow(0 0 36px rgba(201,168,76,.7)); }
 }
 .hero-eyebrow {
   font-family: 'Inter', sans-serif;
@@ -513,8 +511,8 @@ h1, h2, h3, .serif-display {
   line-height: 1;
 }
 @keyframes bubble-glow {
-  0%, 100% { box-shadow: 0 4px 24px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.06), 0 0 0 rgba(201,168,76,0); }
-  50% { box-shadow: 0 6px 28px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.06), 0 0 18px rgba(201,168,76,.45); }
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
 }
 
 .nav-bubble-menu {
@@ -862,7 +860,7 @@ h1, h2, h3, .serif-display {
   font-family: 'Cinzel', serif;
   font-size: 3rem;
   font-weight: 900;
-  color: var(--border);
+  color: var(--text-muted);
   position: absolute;
   top: 0.5rem;
   right: 1rem;
@@ -2591,7 +2589,7 @@ footer {
   padding: 0.4rem 0.75rem;
   border-radius: var(--radius);
   cursor: pointer;
-  opacity: 0.6;
+  opacity: 0.92;
   transition: opacity 0.2s, color 0.2s;
 }
 .btn-moderacion-discreto:hover { opacity: 1; color: var(--gold-lt); border-color: var(--gold); }

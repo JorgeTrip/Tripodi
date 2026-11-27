@@ -27,7 +27,7 @@
   font-family: 'Cinzel', serif;
   font-size: 3rem;
   font-weight: 900;
-  color: var(--border);
+  color: var(--text-muted);
   position: absolute;
   top: 0.5rem;
   right: 1rem;

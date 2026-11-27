@@ -12,8 +12,12 @@
  * de rendimiento web (Core Web Vitals, 0 peticiones HTTP críticas bloqueantes).
  */
 
-const fs = require('fs');
-const path = require('path');
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 /**
  * Concatena y empaqueta los submódulos CSS en un único archivo consolidado.
