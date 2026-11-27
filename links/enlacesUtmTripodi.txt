@@ -1,0 +1,23 @@
+ENLACES DE SEGUIMIENTO UTM — TRÍPODI (ORIGEN DEL APELLIDO)
+==========================================================
+URL base: https://tripodi.netlify.app/
+
+FACEBOOK
+- Grupos de genealogía / Apellido:
+  https://tripodi.netlify.app/?utm_source=facebook&utm_medium=social&utm_campaign=comunidad
+- Perfil / Publicaciones:
+  https://tripodi.netlify.app/?utm_source=facebook&utm_medium=social&utm_campaign=perfil
+
+WHATSAPP
+- Mensajes directos / Grupos familiares:
+  https://tripodi.netlify.app/?utm_source=whatsapp&utm_medium=chat&utm_campaign=compartido
+- Estados:
+  https://tripodi.netlify.app/?utm_source=whatsapp&utm_medium=chat&utm_campaign=estados
+
+INSTAGRAM
+- Bio / Historias:
+  https://tripodi.netlify.app/?utm_source=instagram&utm_medium=social&utm_campaign=bio
+
+NOTA
+Podés cambiar el valor de "utm_campaign=" (sin espacios ni tildes, usando guion bajo)
+para medir publicaciones o grupos específicos en Google Analytics 4 (/seo).
